@@ -1,18 +1,19 @@
 {
-  "name": "cobra",
-  "version": "1.0.0",
-  "title": "مكتبة cobra للغة APL",
-  "description": "النمذجة الأيضية. كلمات عربية للغة APL تلف حزمة cobra.",
-  "entry": "cobra_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cobra"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cobra"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cobra"
+ "name": "cobra",
+ "version": "1.0.0",
+ "title": "مكتبة cobra للغة APL",
+ "description": "النمذجة الأيضية. كلمات عربية للغة APL تلف حزمة cobra.",
+ "entry": "cobra_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cobra"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cobra"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cobra",
+ "package": "cobra"
 }
